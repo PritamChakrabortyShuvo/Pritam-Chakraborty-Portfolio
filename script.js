@@ -85,6 +85,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // Certificate images data (placeholder URLs - replace with actual certificate images)
   const certificateImages = {
     "aws-cert": "Certificates/SAA.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "aws-cert1": "Certificates/CloudOps Engineer.jpeg?auto=compress&cs=tinysrgb&w=800",
     "github-cert": "Certificates/GHAS.jpeg?auto=compress&cs=tinysrgb&w=800",
     "oracle-cert": "Certificates/Oracle.png?auto=compress&cs=tinysrgb&w=800",
     "github-cert1": "Certificates/GHF.jpeg?auto=compress&cs=tinysrgb&w=800",
